@@ -6,7 +6,7 @@
   },
   "bin": {
     "fileName": "alili-xianlutong-all-train-off-line.msgpack.zst",
-    "sha256": "03a10dc2c656802c8d3c3891ddf225fbf3b662d6800ec4878a090e03d7f3c80b",
+    "sha256": "03a10dc2c656802c8d3c3891ddf225fbf3b662d6800ec4878a090e03d7f3c80C",
     "builtAt": "2026-12-08T00:51:12.587Z",
     "trainCount": 13289
   }
