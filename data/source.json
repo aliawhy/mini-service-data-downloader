@@ -1,13 +1,13 @@
 {
   "source": {
-    "sha256": "fe28e7b3a095766315ad1d82d49ff90bb0ebfb782e8311c87e4024223f1d825e",
-    "headFingerprint": "1d42711c6e16a721ce6ea2016827a19255bb350e7e4ad881a56620a411ffc937",
-    "checkedAt": "2026-12-28T08:38:28.827Z"
+    "sha256": "27a96336df8f86d2e0eb37a0fdcd481fb55de17f48548654c269cfe7c21c6e01",
+    "headFingerprint": "315a707a9664fb521a20353520c9eff23d388a8daf6dffaf3c24c6e108af09e3",
+    "checkedAt": "2026-12-28T15:52:16.834Z"
   },
   "bin": {
     "fileName": "alili-xianlutong-all-train-off-line.msgpack.zst",
-    "sha256": "f5ccf73a2a1736fe5f1c8a98fe3be009f0edaa37f5ecfbc95cfcb2f4885d5400",
-    "builtAt": "2026-12-28T08:38:28.827Z",
-    "trainCount": 21864
+    "sha256": "7a4c28d0801e45b055142e7c13b33b5fa548e56bac7e40db5fdfa02911e2752c",
+    "builtAt": "2026-12-28T15:52:16.834Z",
+    "trainCount": 14215
   }
 }
